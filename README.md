@@ -7,8 +7,10 @@ Hello! I'm Elegbeku Habibat, A Data Professional passionate about transforming r
 ## MY PROJECTS:
 ### Market Basket Analysis: The Cable Behind the Phone
 A market basket analysis story: what 185,686 orders revealed about the things customers buy together
-### Tools: MySQL, SQL window functions and CTEs
-</summary>
+### Tools: MySQL, SQL window functions and CTE
+
+<details>
+  <summary>Read more...</summary>
   
   Here is the rest of your detailed write-up! Leave a blank line after the <summary> tag if you want to use *Markdown* formatting inside the expanded section.
 </details>
