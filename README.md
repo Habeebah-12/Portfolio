@@ -30,15 +30,13 @@ The analysis rests on three metrics. Think of them as three witnesses, each tell
 
 
 | Pair | Order together | Support |
-| ---  | ---            | ---     |
+| :--- | :---:| ---:|
 | iphone + Lightning Charging Cable | 1,011 | 0.54% |
 | Google Phone + USB-C Charging Cable| 997 | 0.54% |
-|iPhone + Wired Headphones | 462
+|iPhone + Wired Headphones | 462 |0.25% |
+
 4. The Discovery: Compatibility Runs the Basket
-When I ran the numbers, the strongest pairings were not random. They followed one rule: compatibility.
-iPhone + Wired Headphones
-462
-0.25%
+When I ran the numbers, the strongest pairings were not random. They followed one rule: compatibility
 Google Phone + Wired Headphones
 422
 0.23%
