@@ -42,16 +42,15 @@ Run a live A/B test to measure real revenue uplift.
 Closing The most valuable insight in this project was a small one: customers don’t just buy products, they buy solutions. The phone is the headline, and the cable is the quiet requirement that completes it. Businesses that see these hidden pairings can serve customers better, stock smarter and spend less to earn more. The data was sitting in the receipts all along. It just needed someone to ask what sells together. Appendix: Numbers to Fill In Once you run the corrected query, replace the placeholders: Placeholder Where to find it [CONF] confidence column for each pair (iPhone to Lightning, Google Phone to USB-C, etc.) [LIFT] lift column for the same pairs. It should now be well above 1 [N] Number of orders containing a phone [ESTIMATE] Phone orders x assumed uplift x average cable price Order counts (1,011, 997, 462, 422, 373, 368, 228), total orders (185,686) and support percentages are already correct from your original output.
   
   
-  </summary>
-  
-  Here is the rest of your detailed write-up! Leave a blank line after the <summary> tag if you want to use *Markdown* formatting inside the expanded section.
-</details>
 <!--section 2: List 3-4 key projects-->
 ## MY PROJECTS:
 ### Market Basket Analysis: The Cable Behind the Phone
 A market basket analysis story: what 185,686 orders revealed about the things customers buy together
 ### Tools: MySQL, SQL window functions and CTEs
-
+</summary>
+  
+  Here is the rest of your detailed write-up! Leave a blank line after the <summary> tag if you want to use *Markdown* formatting inside the expanded section.
+</details>
 ### 1. The Opening Scene
 Picture a customer at the checkout of an electronics store. In their hands is a brand new iPhone. Just before paying, they reach for a Lightning charging cable and add it to the pile. It takes two seconds. The cashier doesn't notice, and neither does the business. But multiply that moment by 185,686 orders and it stops being a habit and becomes a pattern worth money.
 I wanted to know what those patterns were, how strong they were, and what a business could do with them.
