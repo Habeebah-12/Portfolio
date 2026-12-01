@@ -2,7 +2,10 @@
 ## ABOUT ME
 Hello! I'm Elegbeku Habibat, A Data Professional passionate about transforming raw data into meaningful insights that drive informed business decisions and improve organisational performance. I work with Microsoft Excel,SQL, and Power BI to clean analyse and interpret and visualize data. 
 
-## Market Basket Analysis: The Cable Behind the Phone
+
+<!--section 2: List 3-4 key projects-->
+## MY PROJECTS:
+Market Basket Analysis, The Cable Behind the Phone
 A market basket analysis story: what 185,686 orders revealed about the things customers buy together
 ### Tools: MySQL, SQL window functions and CTEs
 Draft note: Numbers in [brackets] are placeholders for the corrected confidence and lift values. Order counts and support figures are already final. Delete this note before publishing.
