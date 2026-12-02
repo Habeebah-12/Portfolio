@@ -2,7 +2,16 @@
 ## ABOUT ME
 Hello! I'm Elegbeku Habibat, A Data Professional passionate about transforming raw data into meaningful insights that drive informed business decisions and improve organisational performance. I work with Microsoft Excel,SQL, and Power BI to clean analyse and interpret and visualize data. 
 
-  
+  <details>
+  <summary><b>Read more about my experience...</b></summary>
+  <br>
+
+  Here is the hidden content! You can put **Markdown** inside this block, such as:
+  - Bullet points
+  - [Links](https://github.com)
+  - Code blocks or tech stack badges
+
+</details>
 <!--section 2: List 3-4 key projects-->
 ## MY PROJECTS:
 ### Market Basket Analysis: The Cable Behind the Phone
