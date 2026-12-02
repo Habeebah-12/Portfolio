@@ -13,10 +13,7 @@ A market basket analysis story: what 185,686 orders revealed about the things cu
   <summary><b>Read more about my experience...</b></summary>
   <br>
 
-  Here is the hidden content! You can put **Markdown** inside this block, such as:
-  - Bullet points
-  - [Links](https://github.com)
-  - Code blocks or tech stack badges
+
 ### 1. The Opening Scene
 Picture a customer at the checkout of an electronics store. In their hands is a brand new iPhone. Just before paying, they reach for a Lightning charging cable and add it to the pile. It takes two seconds. The cashier doesn't notice, and neither does the business. But multiply that moment by 185,686 orders and it stops being a habit and becomes a pattern worth money.
 I wanted to know what those patterns were, how strong they were, and what a business could do with them.
@@ -134,3 +131,4 @@ Number of orders containing a phone
 [ESTIMATE]
 Phone orders x assumed uplift x average cable price
 Order counts (1,011, 997, 462, 422, 373, 368, 228), total orders (185,686) and support percentages are already correct from your original output.
+</details>
