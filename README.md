@@ -2,7 +2,14 @@
 ## ABOUT ME
 Hello! I'm Elegbeku Habibat, A Data Professional passionate about transforming raw data into meaningful insights that drive informed business decisions and improve organisational performance. I work with Microsoft Excel,SQL, and Power BI to clean analyse and interpret and visualize data. 
 
-  <details>
+
+<!--section 2: List 3-4 key projects-->
+## MY PROJECTS:
+### Market Basket Analysis: The Cable Behind the Phone
+A market basket analysis story: what 185,686 orders revealed about the things customers buy together
+### Tools: MySQL, SQL window functions and CTE
+  
+   <details>
   <summary><b>Read more about my experience...</b></summary>
   <br>
 
@@ -10,19 +17,6 @@ Hello! I'm Elegbeku Habibat, A Data Professional passionate about transforming r
   - Bullet points
   - [Links](https://github.com)
   - Code blocks or tech stack badges
-
-</details>
-<!--section 2: List 3-4 key projects-->
-## MY PROJECTS:
-### Market Basket Analysis: The Cable Behind the Phone
-A market basket analysis story: what 185,686 orders revealed about the things customers buy together
-### Tools: MySQL, SQL window functions and CTE
-
-<details>
-  <summary>Read more...</summary>
-  
-  Here is the rest of your detailed write-up! Leave a blank line after the <summary> tag if you want to use *Markdown* formatting inside the expanded section.
-</details>
 ### 1. The Opening Scene
 Picture a customer at the checkout of an electronics store. In their hands is a brand new iPhone. Just before paying, they reach for a Lightning charging cable and add it to the pile. It takes two seconds. The cashier doesn't notice, and neither does the business. But multiply that moment by 185,686 orders and it stops being a habit and becomes a pattern worth money.
 I wanted to know what those patterns were, how strong they were, and what a business could do with them.
