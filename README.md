@@ -31,6 +31,7 @@ Market basket analysis answers all of these by turning raw transaction logs into
 The analysis rests on three metrics. Think of them as three witnesses, each telling a different part of the story.
 1. Support: "How common is this?" Support is the share of all orders that contain both items. If 1,011 out of 185,686 orders contain an iPhone and a Lightning cable, the support is about 0.54%. It tells us whether a pairing is common enough to matter.
 2. Confidence: "If they buy A, how likely are they to buy B?" Confidence is the probability of buying the second item, given the first. It is directional. "Of iPhone buyers, 10.1% also bought a Lightning cable" is a different statement from "Of Lightning cable buyers, 9.54% also bought an iPhone."
+
 ![image](confidence query.jpg)
    
 4. Lift: "Is this real, or just popularity?" Lift is the honest witness. Some items appear in so many baskets that they co-occur with everything by chance. Lift compares the pairing against what chance alone would produce. A lift of 1 means no real relationship. Anything well above 1 means the items are pulled together by something real.
