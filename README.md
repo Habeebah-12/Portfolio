@@ -1,4 +1,3 @@
-# Portfolio
 ## ABOUT ME
 Hello! I'm Elegbeku Habibat, A Data Professional passionate about transforming raw data into meaningful insights that drive informed business decisions and improve organisational performance. I work with Microsoft Excel,SQL, and Power BI to clean analyse and interpret and visualize data. 
 
@@ -36,31 +35,24 @@ The analysis rests on three metrics. Think of them as three witnesses, each tell
    
 3. Confidence: "If they buy A, how likely are they to buy B?" Confidence is the probability of buying the second item, given the first. It is directional. "Of iPhone buyers, 10.1% also bought a Lightning cable" is a different statement from "Of Lightning cable buyers, 9.54% also bought an iPhone."
 
-<img src="confidence query.jpg" alt="Alt text" width="600">
+<img src="confidence query.jpg" alt="Alt text" width="600"> <img src="confidence table.jpg" alt="Alt text" width="600">
    
 4. Lift: "Is this real, or just popularity?" Lift is the honest witness. Some items appear in so many baskets that they co-occur with everything by chance. Lift compares the pairing against what chance alone would produce. A lift of 1 means no real relationship. Anything well above 1 means the items are pulled together by something real.
 
+<img src="lift query.jpg" alt="Alt text" width="600"><img src="lift table.jpg" alt="Alt text" width="600">
 
 | Pair | Order together | Support |
 | :--- | :---:| ---:|
 | iphone + Lightning Charging Cable | 1,011 | 0.54% |
 | Google Phone + USB-C Charging Cable| 997 | 0.54% |
 |iPhone + Wired Headphones | 462 |0.25% |
+|Google Phone + Wired Headphones|422|0.23%|
+|iPhone + Apple AirPods| 373 |0.20%|
+|Vareebadd Phone + USB-C Charging Cable|368|0.20%|
+|Google Phone + Bose SoundSport Headphones|228|0.12%|
 
 - ### The Discovery: Compatibility Runs the Basket
 When I ran the numbers, the strongest pairings were not random. They followed one rule: compatibility
-Google Phone + Wired Headphones
-422
-0.23%
-iPhone + Apple AirPods
-373
-0.20%
-Vareebadd Phone + USB-C Charging Cable
-368
-0.20%
-Google Phone + Bose SoundSport Headphones
-228
-0.12%
 Three things stand out.
 The phone decides the cable. iPhones travel with Lightning cables. Google and Vareebadd phones travel with USB-C. Customers are not browsing for cables. They are solving a compatibility problem the moment they buy the phone. Confidence for these pairs is [CONF] and lift is [LIFT], which confirms this is a real attachment and not a coincidence of popular products.
 The ecosystem decides the audio. Apple AirPods appear with iPhones, while Bose headphones appear with the Google Phone. Brand loyalty and ecosystem choices show up directly in the baskets.
@@ -138,4 +130,86 @@ Number of orders containing a phone
 [ESTIMATE]
 Phone orders x assumed uplift x average cable price
 Order counts (1,011, 997, 462, 422, 373, 368, 228), total orders (185,686) and support percentages are already correct from your original output.
+</details>
+
+
+### Hospital Performance Power BI capstone brief
+### Dataset: Healthcare_Analysis_Dataset.xlsx · 55,500 admissions · 10 hospitals · May 2019 – May 2024
+### Tools: Microsoft Power BI, Power Query, DAX
+  
+   <details>
+  <summary><b>Read more about my experience...</b></summary>
+  <br>
+
+  ### 1. Project Overview
+This project involved analysing 55,000 hospital admission records across 10 hospitals, covering May 2019 to May 2024.
+
+The objective was to evaluate hospital performance, understand patient admission patterns, identify common medical conditions and examine factors affecting patient care.
+
+An interactive Power BI dashboard was developed to transform raw healthcare data into meaningful insights that support healthcare management and data-driven decision-making.
+### 2. Business Problems
+The analysis was guided by five key business questions:
+1. How have hospital admissions changed over time, and when are the peak admission periods?
+2. Which medical conditions account for the highest number of admissions across the ten hospitals?
+3. Which hospitals have the longest average patient stays?
+4. How do Emergency, Urgent and Elective admissions differ across age groups and gender?
+5. Which medical conditions and medications are most associated with abnormal test results?
+### 3. Data Preparation
+Before analysis, the dataset was cleaned and prepared for reporting.
+- Examined 55,000 records for missing values and duplicates.
+- Identified 108 negative billing values and flagged them for exclusion from valid billing calculations.
+- Created a Length of Stay column using admission and discharge dates.
+- Categorised patients into age groups.
+- Prepared the data for hospital performance and patient admission analysis.
+### 4. Key Findings and Results
+55,000
+Hospital admission records
+
+10
+Hospitals analysed
+
+5 years
+Analysis period
+
+
+
+- Finding 1: Hospital Admission Trends
+
+Admissions remained relatively stable across the full years analysed, with approximately 11,000 admissions annually. August 2020 recorded the highest monthly figure of 1,014 admissions.
+
+- Finding 2: Dominant Medical Conditions
+
+Hypertension and Diabetes recorded 13,875 admissions each, making them the leading conditions by admission volume. Houston Methodist Hospital recorded over 5,000 admissions for each condition.
+
+- Finding 3: Average Length of Stay
+
+Average hospital stays were remarkably similar across the ten hospitals, ranging from approximately 15.39 to 15.75 days.
+
+- Finding 4: Emergency Admissions Among Children
+
+Approximately 41% of admissions among patients under 17 were emergencies, highlighting an area that deserves further investigation.
+
+- Finding 5: Abnormal Test Results
+
+Hypertension, Cancer and Asthma recorded 100% abnormal test-result rates in the analysis. Cedars-Sinai Medical Hospital recorded the highest abnormal rates.
+
+### 5. Recommendations to Management
+Based on the findings, the following recommendations were proposed:
+- Capacity planning: Consider additional staffing arrangements during July and August to prepare for potential increases in admissions.
+- Preventive healthcare: Strengthen prevention and management programmes for Hypertension and Diabetes.
+- Paediatric care: Review emergency admission patterns among children and assess paediatric unit capacity.
+- Clinical monitoring: Investigate the abnormal test-result patterns associated with the identified conditions and medications.
+- Hospital performance: Continue monitoring average length of stay to identify opportunities for improving patient management.
+### 6. Skills Demonstrated
+- Data cleaning and transformation
+- Exploratory data analysis
+- Healthcare data analytics
+- KPI development
+- Data visualisation
+- Interactive dashboard development
+- Business intelligence and reporting
+- Insight generation and recommendations
+Tools: Microsoft Power BI and Power Query.
+### 7. Project Impact
+The project demonstrates how healthcare admission data can be transformed into actionable business intelligence. It provides hospital management with visibility into admission trends, common medical conditions, patient demographics and clinical indicators, helping identify areas that deserve further attention and supporting more informed operational decisions.
 </details>
