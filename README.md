@@ -1,5 +1,12 @@
 ## ABOUT ME
-Hello! I'm Elegbeku Habibat, A Data Professional passionate about transforming raw data into meaningful insights that drive informed business decisions and improve organisational performance. I work with Microsoft Excel,SQL, and Power BI to clean analyse and interpret and visualize data. 
+Hello! I'm Elegbeku Habibat, A Data Professional passionate about transforming raw data into meaningful insights that drive informed business decisions and improve organisational performance. I work with Microsoft Excel,SQL, and Power BI to clean analyse and interpret and visualize data.
+
+## 🔍 WHAT I DO
+- 📊 **Data analysis:** I clean, organise, and analyse data in Excel and SQL to find patterns and answer business questions.
+- 📈 **Dashboards & visualization:** I build interactive Power BI dashboards that make performance easy to understand at a glance.
+- 🧹 **Data cleaning & preparation:** I turn messy, raw data into accurate datasets that are ready for analysis.
+- 📝 **Reporting & insights:** I summarise findings into clear reports that help teams make decisions.
+- 💼 **Business thinking:** My statistical background helps me connect data to real business outcomes.
 
 
 <!--section 2: List 3-4 key projects-->
@@ -213,3 +220,5 @@ Tools: Microsoft Power BI and Power Query.
 ### 7. Project Impact
 The project demonstrates how healthcare admission data can be transformed into actionable business intelligence. It provides hospital management with visibility into admission trends, common medical conditions, patient demographics and clinical indicators, helping identify areas that deserve further attention and supporting more informed operational decisions.
 </details>
+
+### MY CONTACTS
