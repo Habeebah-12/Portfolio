@@ -1,18 +1,19 @@
 ## ABOUT ME
-Hello!😊 I'm Elegbeku Habibat, A Data Professional passionate about transforming raw data into meaningful insights that drive informed business decisions and improve organisational performance. I work with Microsoft Excel,SQL, and Power BI to clean analyse and interpret and visualize data.
+Hello!😊 I'm Elegbeku Habibat, A Data Analyst focus on transforming raw data into meaningful insights that support informed business decisions and improve organisational performance. I work with Microsoft Excel,SQL, and Power BI to clean, analyse and interpret and visualize data.My approach combines analytical thinking, attention to detail and business understanding to uncover trends, identify patterns and translate complex datasets into actionable insights.
 
 ## 🔍 WHAT I DO
-- 📊 **Data analysis:** I clean, organise, and analyse data in Excel and SQL to find patterns and answer business questions.
-- 📈 **Dashboards & visualization:** I build interactive Power BI dashboards that make performance easy to understand at a glance.
 - 🧹 **Data cleaning & preparation:** I turn messy, raw data into accurate datasets that are ready for analysis.
-- 📝 **Reporting & insights:** I summarise findings into clear reports that help teams make decisions.
-- 💼 **Business thinking:** My statistical background helps me connect data to real business outcomes.
+- 📊 **Data analysis:** I clean, organise, and analyse data in Excel and SQL to find patterns and answer business questions.
+- 📈 **Dashboards development & visualization:** I build interactive Power BI dashboards that make performance easy to understand at a glance.
+- 📝 **Business Intelligence & Reporting :** I summarise findings into clear reports that help teams make decisions.
+- 💼 **SQL Queries and Data Management:** My statistical background helps me connect data to real business outcomes.
 
 
 <!--section 2: List 3-4 key projects-->
 ## MY PROJECTS:
 ### Market Basket Analysis: The Cable Behind the Phone
 A market basket analysis story: what 185,686 orders revealed about the things customers buy together
+
 ### Tools: MySQL, SQL window functions and CTE
   
    <details>
@@ -142,6 +143,7 @@ Order counts (1,011, 997, 462, 422, 373, 368, 228), total orders (185,686) and s
 
 ### Hospital Performance Power BI capstone brief
 Dataset: Healthcare_Analysis_Dataset.xlsx · 55,500 admissions · 10 hospitals · May 2019 – May 2024
+
 ### Tools: Microsoft Power BI, Power Query, DAX, Data Visualization.
   
    <details>
