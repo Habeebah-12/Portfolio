@@ -1,5 +1,5 @@
 ## ABOUT ME
-Hello!😊 I'm Elegbeku Habibat, A Data Analyst focus on transforming raw data into meaningful insights that support informed business decisions and improve organisational performance. I work with Microsoft Excel,SQL, and Power BI to clean, analyse and interpret and visualize data.My approach combines analytical thinking, attention to detail and business understanding to uncover trends, identify patterns and translate complex datasets into actionable insights.
+Hello!😊 I'm Elegbeku Habibat, A Data Analyst focus on transforming raw data into meaningful insights that support informed business decisions and improve organisational performance. I work with Microsoft Excel,SQL, and Power BI to clean, analyse, interpret and visualize data.My approach combines analytical thinking, attention to detail and business understanding to uncover trends, identify patterns and translate complex datasets into actionable insights.
 
 ## 🔍 WHAT I DO
 - 🧹 **Data cleaning & preparation:** I turn messy, raw data into accurate datasets that are ready for analysis.
@@ -13,7 +13,6 @@ Hello!😊 I'm Elegbeku Habibat, A Data Analyst focus on transforming raw data i
 ## MY PROJECTS:
 ### Market Basket Analysis: The Cable Behind the Phone
 **A market basket analysis story:** what 185,686 orders revealed about the things customers buy together
-
 ### Tools: MySQL, SQL window functions and CTE
   
    <details>
@@ -143,7 +142,6 @@ Order counts (1,011, 997, 462, 422, 373, 368, 228), total orders (185,686) and s
 
 ### Hospital Performance Power BI capstone brief
 **Dataset:** Healthcare_Analysis_Dataset.xlsx · 55,500 admissions · 10 hospitals · May 2019 – May 2024
-
 ### Tools: Microsoft Power BI, Power Query, DAX, Data Visualization.
   
    <details>
@@ -224,3 +222,5 @@ The project demonstrates how healthcare admission data can be transformed into a
 </details>
 
 ### MY CONTACTS
+📞 +2347036412200
+
