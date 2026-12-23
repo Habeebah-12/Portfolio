@@ -39,11 +39,11 @@ The analysis rests on three metrics. Think of them as three witnesses, each tell
    
 |<img src="support value query.jpg" alt="Alt text" width="600">|<img src="support value table.jpg" alt="Alt text" width="600">|
    
-3. Confidence: "If they buy A, how likely are they to buy B?" Confidence is the probability of buying the second item, given the first. It is directional. "Of iPhone buyers, 10.1% also bought a Lightning cable" is a different statement from "Of Lightning cable buyers, 9.54% also bought an iPhone."
+2. Confidence: "If they buy A, how likely are they to buy B?" Confidence is the probability of buying the second item, given the first. It is directional. "Of iPhone buyers, 10.1% also bought a Lightning cable" is a different statement from "Of Lightning cable buyers, 9.54% also bought an iPhone."
 
 <img src="confidence query.jpg" alt="Alt text" width="600"> <img src="confidence table.jpg" alt="Alt text" width="600">
    
-4. Lift: "Is this real, or just popularity?" Lift is the honest witness. Some items appear in so many baskets that they co-occur with everything by chance. Lift compares the pairing against what chance alone would produce. A lift of 1 means no real relationship. Anything well above 1 means the items are pulled together by something real.
+3. Lift: "Is this real, or just popularity?" Lift is the honest witness. Some items appear in so many baskets that they co-occur with everything by chance. Lift compares the pairing against what chance alone would produce. A lift of 1 means no real relationship. Anything well above 1 means the items are pulled together by something real.
 
 <img src="lift query.jpg" alt="Alt text" width="600"><img src="lift table.jpg" alt="Alt text" width="600">
 
