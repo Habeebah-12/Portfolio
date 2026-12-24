@@ -14,7 +14,6 @@ Hello!😊 I'm Elegbeku Habibat, A Data Analyst focus on transforming raw data i
 ### Market Basket Analysis: The Cable Behind the Phone
 **A market basket analysis story:** what 185,686 orders revealed about the things customers buy together
 ### Tools: MySQL, SQL window functions and CTE
-  
    <details>
   <summary><b>Read more about my experience...</b></summary>
   <br>
@@ -143,7 +142,6 @@ Order counts (1,011, 997, 462, 422, 373, 368, 228), total orders (185,686) and s
 ### Hospital Performance Power BI capstone brief
 **Dataset:** Healthcare_Analysis_Dataset.xlsx · 55,500 admissions · 10 hospitals · May 2019 – May 2024
 ### Tools: Microsoft Power BI, Power Query, DAX, Data Visualization.
-  
    <details>
   <summary><b>Read more about my experience...</b></summary>
   <br>
